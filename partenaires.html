@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>HNMTP – Partenaires & Références</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+@keyframes slow-zoom {
+from { transform: scale(1.05); }
+to { transform: scale(1.12); }
+}
+
+/* Marquee infini : on translate d'une "moitié" car contenu dupliqué */
+@keyframes marquee {
+0% { transform: translateX(0); }
+100% { transform: translateX(-50%); }
+}
+.marquee-track {
+width: max-content;
+display: flex;
+gap: 2.5rem;
+animation: marquee 22s linear infinite;
+}
+
+/* (optionnel) pause au survol */
+.marquee:hover .marquee-track { animation-play-state: paused; }
+</style>
+</head>
+
+<body class="bg-white text-slate-900">
+
+<!-- =======================
+HEADER
+======================== -->
+<header class="border-b py-5 bg-white/80 backdrop-blur">
+<div class="container mx-auto flex items-center justify-between px-6">
+
+<!-- LOGO HNMTP -->
+<a href="index.html" class="flex items-center gap-2">
+<img src="images/hnmtp-logo/logo.png" class="h-10 w-auto" alt="Logo HNMTP">
+<span class="text-xl font-bold">HNMTP</span>
+</a>
+
+<!-- MENU NAVIGATION -->
+<nav class="flex gap-6 text-sm font-medium">
+<a href="index.html" class="hover:text-yellow-500">Accueil</a>
+<a href="services.html" class="hover:text-yellow-500">Services</a>
+<a href="contact.html" class="hover:text-yellow-500">Contact</a>
+<a href="partenaires.html" class="text-yellow-500 font-semibold">Partenaires</a>
+</nav>
+
+</div>
+</header>
+
+<!-- =======================
+HERO
+======================== -->
+<section class="relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-slate-900/80 to-slate-700/60"></div>
+
+<img src="images/partenaires/banierepartenaires.jpg"
+alt="Partenaires HNMTP"
+class="h-[45vh] w-full object-cover scale-105 animate-[slow-zoom_14s_ease-in-out_infinite_alternate]" />
+
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="text-center text-white max-w-2xl px-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]">
+<h2 class="text-4xl md:text-5xl font-extrabold">Nos partenaires & références</h2>
+<p class="text-lg text-white/90 mt-3">
+Entreprises, collectivités et particuliers qui nous font confiance.
+</p>
+</div>
+</div>
+</section>
+
+<!-- =======================
+CAROUSEL MARQUE (infini)
+======================== -->
+<section class="py-12 bg-white">
+<div class="container mx-auto px-6">
+<p class="text-center text-xs font-semibold tracking-wide text-slate-500 uppercase">
+Ils nous font confiance
+</p>
+
+<!-- wrapper -->
+<div class="marquee mt-6 overflow-hidden relative">
+<!-- track (contenu dupliqué) -->
+<div class="marquee-track">
+<!-- LISTE 1 -->
+<a href="https://www.ert-technologies.fr" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/erttechnologies.png" alt="ERT Technologies" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://www.kiloutou.fr/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/kiloutou.jpg" alt="Kiloutou" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://soprodem.fr/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/soprodem.png" alt="Soprodem" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="#" class="shrink-0">
+<img src="images/logos/chiezeespacesverts.png" alt="Chieze Espaces Verts" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://www.pum.fr/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/pum.png" alt="PUM" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://www.bsb-education.com/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/bsb.png" alt="BSB" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+
+<!-- LISTE 2 (copie identique pour boucle fluide) -->
+<a href="https://www.ert-technologies.fr" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/erttechnologies.png" alt="ERT Technologies" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://www.kiloutou.fr/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/kiloutou.jpg" alt="Kiloutou" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://soprodem.fr/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/soprodem.png" alt="Soprodem" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="#" class="shrink-0">
+<img src="images/logos/chiezeespacesverts.png" alt="Chieze Espaces Verts" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://www.pum.fr/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/pum.png" alt="PUM" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+<a href="https://www.bsb-education.com/" target="_blank" rel="noopener" class="shrink-0">
+<img src="images/logos/bsb.png" alt="BSB" class="h-10 w-auto object-contain opacity-95 hover:opacity-100 transition" />
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- =======================
+GRID PARTENAIRES
+======================== -->
+<section class="container mx-auto px-6 py-16">
+<h3 class="text-3xl font-bold text-center">Entreprises & collectivités</h3>
+<p class="text-center text-slate-600 mt-2">
+HNMTP intervient pour des chantiers publics et privés dans la Loire (42) et alentours.
+</p>
+
+<div class="grid gap-8 mt-10 md:grid-cols-3">
+
+<!-- ERT -->
+<a href="https://www.ert-technologies.fr"
+target="_blank" rel="noopener"
+class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition block">
+<img src="images/logos/erttechnologies.png" alt="ERT Technologies" class="h-10 mb-4 object-contain" />
+<h4 class="text-lg font-semibold">ERT Technologies</h4>
+<p class="mt-2 text-sm text-slate-600">
+Partenaire spécialisé dans les solutions techniques et industrielles. Collaboration sur des projets de voirie,
+réseaux et aménagements nécessitant expertise, fiabilité et coordination terrain.
+</p>
+</a>
+
+<!-- Kiloutou -->
+<a href="https://www.kiloutou.fr/"
+target="_blank" rel="noopener"
+class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition block">
+<img src="images/logos/kiloutou.jpg" alt="Kiloutou" class="h-10 mb-4 object-contain" />
+<h4 class="text-lg font-semibold">Kiloutou</h4>
+<p class="mt-2 text-sm text-slate-600">
+Kiloutou accompagne HNMTP dans la location de matériels et d’engins de chantier, indispensables à la réalisation
+de travaux de terrassement, réseaux et aménagements, avec un haut niveau de disponibilité.
+</p>
+</a>
+
+<!-- Soprodem -->
+<a href="https://soprodem.fr/"
+target="_blank" rel="noopener"
+class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition block">
+<img src="images/logos/soprodem.png" alt="Soprodem" class="h-10 mb-4 object-contain" />
+<h4 class="text-lg font-semibold">Soprodem</h4>
+<p class="mt-2 text-sm text-slate-600">
+Soprodem accompagne HNMTP en fournissant des matériaux et solutions techniques pour les travaux de réseaux,
+d’assainissement et de VRD, garantissant fiabilité et conformité sur chaque chantier.
+</p>
+</a>
+
+<!-- Chieze Espaces Verts -->
+<a href="https://www.chieze.fr/"
+target="_blank" rel="noopener"
+class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition block">
+<img src="images/logos/chiezeespacesverts.png" alt="Chieze Espaces Verts" class="h-10 mb-4 object-contain" />
+<h4 class="text-lg font-semibold">Chieze Espaces Verts</h4>
+<p class="mt-2 text-sm text-slate-600">
+Chieze Espaces Verts accompagne HNMTP dans les travaux d’aménagements paysagers et d’espaces extérieurs. Leur expertise en création et entretien d’espaces verts complète nos interventions de terrassement, bordures et finitions, afin de livrer des aménagements durables, esthétiques et parfaitement intégrés à leur environnement.
+</p>
+</a>
+
+<!-- PUM -->
+<a href="https://www.mypum.fr/"
+target="_blank" rel="noopener"
+class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition block">
+<img src="images/logos/pum.png" alt="PUM" class="h-10 mb-4 object-contain" />
+<h4 class="text-lg font-semibold">PUM</h4>
+<p class="mt-2 text-sm text-slate-600">
+PUM accompagne HNMTP dans l’approvisionnement en matériaux et solutions pour les réseaux d’eau, d’assainissement et de VRD. Grâce à la qualité de leurs produits et à leur expertise technique, PUM contribue à la fiabilité, à la conformité et à la durabilité des installations réalisées sur nos chantiers.
+</p>
+</a>
+
+<!-- BSB -->
+<a href="https://www.bsb-education.com/"
+target="_blank" rel="noopener"
+class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition block">
+<img src="images/logos/bsb.png" alt="BSB" class="h-10 mb-4 object-contain" />
+<h4 class="text-lg font-semibold">PUM</h4>
+<p class="mt-2 text-sm text-slate-600">
+BSB accompagne HNMTP à travers des collaborations avec le monde académique et économique, favorisant le développement des compétences, l’innovation et la professionnalisation des acteurs du territoire. Ce partenariat s’inscrit dans une démarche de transmission, de montée en compétences et de lien durable entre formation et réalité du terrain.
+</p>
+</a>
+</div>
+</section>
+
+<!-- =======================
+AVIS / CONFIANCE
+======================== -->
+<section class="bg-slate-50 py-16 px-6">
+<div class="container mx-auto grid gap-10 md:grid-cols-2 items-center">
+
+<div>
+<h3 class="text-3xl font-bold">Pourquoi ils travaillent avec nous ?</h3>
+<p class="mt-3 text-slate-600">
+Des délais tenus, une communication claire et des chantiers propres une fois terminés.
+</p>
+<ul class="mt-5 space-y-2 text-slate-700 text-sm">
+<li>• Devis détaillé et transparent</li>
+<li>• Respect des délais annoncés</li>
+<li>• Équipe formée et autonome</li>
+<li>• Suivi du chantier jusqu’aux finitions</li>
+</ul>
+</div>
+
+<div class="grid gap-4">
+<div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+<p class="text-sm text-slate-700">
+“Chantier de voirie réalisé dans les temps, communication fluide et finitions propres. Nous retravaillerons avec HNMTP.”
+</p>
+<p class="mt-2 text-xs text-slate-500">— Responsable technique, commune (42)</p>
+</div>
+<div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+<p class="text-sm text-slate-700">
+“Accès maison + cour en enrobé : équipe ponctuelle et efficace, résultat conforme au devis.”
+</p>
+<p class="mt-2 text-xs text-slate-500">— Client particulier, Rive-de-Gier</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- =======================
+CTA
+======================== -->
+<section class="py-16 bg-slate-900 text-white text-center">
+<h2 class="text-3xl font-bold">Un projet ? Devenez partenaire.</h2>
+<p class="mt-2 text-white/80">Collectivités, entreprises, lotisseurs, particuliers.</p>
+<a href="contact.html"
+class="mt-6 inline-block bg-yellow-400 text-slate-900 px-6 py-3 rounded-xl font-semibold">
+Nous contacter
+</a>
+</section>
+
+<!-- =======================
+FOOTER
+======================== -->
+<footer class="text-center text-sm text-slate-600 py-8 border-t">
+© HNMTP – SIREN 929 391 274 — APE 43.12A
+</footer>
+
+<!-- =======================
+WHATSAPP BUBBLE
+======================== -->
+<a href="https://wa.me/33774841337?text=Bonjour,%20j’aimerais%20échanger%20sur%20un%20projet%20ou%20un%20partenariat."
+class="fixed bottom-5 right-5 h-14 w-14 rounded-full bg-green-500 shadow-lg text-white flex items-center justify-center text-2xl">
+✆
+</a>
+
+</body>
+</html>

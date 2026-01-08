@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>HNMTP – Nos Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @keyframes slow-zoom { 
+      from { transform: scale(1.05);} 
+      to { transform: scale(1.12);} 
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900">
+
+<!-- =======================
+       HEADER SIMPLE
+======================== -->
+<header class="border-b py-5 bg-white/80 backdrop-blur">
+  <div class="container mx-auto flex items-center justify-between px-6">
+
+    <!-- LOGO HNMTP -->
+    <a href="index.html" class="flex items-center gap-2">
+  <img src="images/hnmtp-logo/logo.png" class="h-10 w-auto">
+  <span class="text-xl font-bold">HNMTP</span>
+</a>
+
+
+    <!-- MENU NAVIGATION -->
+    <nav class="flex gap-6 text-sm font-medium">
+      <a href="index.html" class="hover:text-yellow-500">Accueil</a>
+      <a href="services.html" class="text-yellow-500 font-semibold">Services</a>
+      <a href="contact.html" class="hover:text-yellow-500">Contact</a>
+      <a href="partenaires.html" class="hover:text-yellow-500">Partenaires</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- =======================
+       HERO
+======================== -->
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-slate-900/80 to-slate-700/60"></div>
+
+  <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1920&auto=format&fit=crop"
+       class="h-[45vh] w-full object-cover scale-105 animate-[slow-zoom_14s_ease-in-out_infinite_alternate]">
+
+  <div class="absolute inset-0 flex items-center justify-center">
+    <div class="text-center text-white max-w-2xl px-6">
+      <h2 class="text-4xl md:text-5xl font-extrabold">Nos Services</h2>
+      <p class="text-lg text-white/90 mt-3">
+        Du terrassement aux enrobés : une équipe experte pour vos chantiers.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- =======================
+       SERVICES GRID
+======================== -->
+<section class="container mx-auto px-6 py-16">
+  <h2 class="text-3xl font-bold text-center">Une équipe, plusieurs expertises</h2>
+  <p class="text-center text-slate-600 mt-2">Des travaux fiables, propres et rapides.</p>
+
+  <div class="grid mt-12 gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+    <!-- SERVICE -->
+    <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:-translate-y-1 hover:shadow-lg transition">
+      <img src="images/terrassement/terrasement.png"
+           class="h-48 w-full object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">Terrassement & VRD</h3>
+        <p class="text-slate-600 text-sm mt-2">Décaissement, plateformes, nivellement, évacuation…</p>
+        <a href="service-terrassement.html" class="inline-block mt-4 px-4 py-2 bg-slate-900 text-white rounded-xl text-sm font-semibold">Voir le service</a>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:-translate-y-1 hover:shadow-lg transition">
+      <img src="images/enrobes/enrobes.png"
+           class="h-48 w-full object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">Enrobés & Bétons décoratifs</h3>
+        <p class="text-slate-600 text-sm mt-2">Allées, accès, bétons désactivés, finitions…</p>
+        <a href="service-enrobes.html" class="inline-block mt-4 px-4 py-2 bg-slate-900 text-white rounded-xl text-sm font-semibold">Voir le service</a>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:-translate-y-1 hover:shadow-lg transition">
+      <img src="images/assainissement/assainissement.jpg"
+           class="h-48 w-full object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">Assainissement (EU/EP)</h3>
+        <p class="text-slate-600 text-sm mt-2">Fosses, micro-stations, raccordements…</p>
+        <a href="service-assainissement.html" class="inline-block mt-4 px-4 py-2 bg-slate-900 text-white rounded-xl text-sm font-semibold">Voir le service</a>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:-translate-y-1 hover:shadow-lg transition">
+      <img src="images/reseaux/reseaux.png"
+           class="h-48 w-full object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">Réseaux secs / Fibre</h3>
+        <p class="text-slate-600 text-sm mt-2">Fourreaux, chambres, tirage fibre…</p>
+        <a href="service-reseaux.html" class="inline-block mt-4 px-4 py-2 bg-slate-900 text-white rounded-xl text-sm font-semibold">Voir le service</a>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:-translate-y-1 hover:shadow-lg transition">
+      <img src="images/bordures/bordure.png"
+           class="h-48 w-full object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold">Bordures & Aménagements</h3>
+        <p class="text-slate-600 text-sm mt-2">Bordures P1/P2, caniveaux, finitions…</p>
+        <a href="service-bordures.html" class="inline-block mt-4 px-4 py-2 bg-slate-900 text-white rounded-xl text-sm font-semibold">Voir le service</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================
+       CTA
+======================== -->
+<section class="py-16 bg-slate-900 text-white text-center">
+  <h2 class="text-3xl font-bold">Besoin d’un devis ?</h2>
+  <p class="mt-2 text-white/80">Réponse sous 24–48h – Rive-de-Gier et alentours.</p>
+  <a href="contact.html"
+     class="mt-6 inline-block bg-yellow-400 text-slate-900 px-6 py-3 rounded-xl font-semibold">
+     Demander un devis
+  </a>
+</section>
+
+<!-- =======================
+       FOOTER
+======================== -->
+<footer class="text-center text-sm text-slate-600 py-8 border-t">
+  © HNMTP – SIREN 929 391 274 — APE 43.12A  
+</footer>
+
+<!-- =======================
+       WHATSAPP BUBBLE
+======================== -->
+<a href="https://wa.me/33774841337?text=Bonjour,%20j’aimerais%20plus%20d’informations%20sur%20vos%20services."
+   class="fixed bottom-5 right-5 h-14 w-14 rounded-full bg-green-500 shadow-lg text-white
+          flex items-center justify-center text-2xl">
+   ✆
+</a>
+
+</body>
+</html>

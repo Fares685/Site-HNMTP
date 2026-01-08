@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>HNMTP – Bordures & Aménagements</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @keyframes slow-zoom {
+      from { transform: scale(1.05);}
+      to   { transform: scale(1.12);}
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900">
+
+<!-- =======================
+       HEADER
+======================== -->
+<header class="border-b py-5 bg-white/80 backdrop-blur">
+  <div class="container mx-auto flex items-center justify-between px-6">
+    <h1 class="text-xl font-bold">HNMTP</h1>
+    <nav class="flex gap-6 text-sm font-medium">
+      <a href="index.html" class="hover:text-yellow-500">Accueil</a>
+      <a href="services.html" class="hover:text-yellow-500">Services</a>
+      <a href="contact.html" class="hover:text-yellow-500">Contact</a>
+      <a href="partenaires.html" class="hover:text-yellow-500">Partenaires</a>
+    </nav>
+  </div>
+</header>
+
+<!-- =======================
+       HERO
+======================== -->
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-slate-900/80 to-slate-700/60"></div>
+
+  <img src="images/bordures/bordures banieres.png"
+       class="h-[50vh] w-full object-cover scale-105 animate-[slow-zoom_14s_ease-in-out_infinite_alternate]"
+       alt="Bordures et aménagements">
+
+  <div class="absolute inset-0 flex items-end pb-10">
+    <div class="container mx-auto px-6">
+      <div class="max-w-3xl text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]">
+        <span class="inline-block bg-yellow-400 text-slate-900 px-3 py-1 rounded-full text-xs font-semibold uppercase">
+          Service
+        </span>
+
+        <h2 class="mt-3 text-4xl md:text-5xl font-extrabold">Bordures & aménagements</h2>
+
+        <p class="mt-3 text-lg text-white/90">
+          Bordures P1/P2, caniveaux, finitions d’enrobés, accotements et petits aménagements pour des extérieurs nets et durables.
+        </p>
+
+        <div class="flex flex-wrap gap-3 mt-4 text-sm">
+          <span class="bg-white/10 px-3 py-1 rounded-full backdrop-blur">Bordures P1/P2</span>
+          <span class="bg-white/10 px-3 py-1 rounded-full backdrop-blur">Caniveaux & évacuation</span>
+          <span class="bg-white/10 px-3 py-1 rounded-full backdrop-blur">Finitions propres</span>
+        </div>
+
+        <a href="contact.html"
+           class="mt-5 inline-block bg-yellow-400 text-slate-900 font-semibold px-5 py-3 rounded-xl">
+          Demander un devis
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================
+       CONTENU
+======================== -->
+<section class="container mx-auto px-6 py-14 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+
+  <!-- COLONNE GAUCHE -->
+  <div>
+
+    <!-- Prestations -->
+    <section id="prestations">
+      <h3 class="text-3xl font-bold">Prestations incluses</h3>
+      <p class="mt-2 text-slate-600">
+        Des bordures qui tiennent dans le temps, des finitions propres et des niveaux maîtrisés pour sécuriser vos extérieurs.
+      </p>
+
+      <div class="grid gap-6 md:grid-cols-2 mt-6">
+
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Pose de bordures P1 / P2</h4>
+          <p class="mt-1 text-sm text-slate-600">
+            Bordures béton pour délimiter allées, accès et espaces verts, avec un alignement précis.
+          </p>
+        </div>
+
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Caniveaux & avaloirs</h4>
+          <p class="mt-1 text-sm text-slate-600">
+            Mise en place de caniveaux, grilles et avaloirs pour guider et évacuer les eaux de pluie.
+          </p>
+        </div>
+
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Finitions d’enrobés</h4>
+          <p class="mt-1 text-sm text-slate-600">
+            Reprise des rives, réglage des niveaux et jonctions propres autour des ouvrages existants.
+          </p>
+        </div>
+
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Accotements & petits aménagements</h4>
+          <p class="mt-1 text-sm text-slate-600">
+            Aménagement des bas-côtés, stabilisation de talus, transitions entre voirie et espaces verts.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Étapes -->
+    <section id="etapes" class="mt-14">
+      <h3 class="text-3xl font-bold">Étapes d’un chantier de bordures</h3>
+
+      <ol class="grid gap-6 md:grid-cols-5 mt-4 text-sm">
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold text-slate-900">1</div>
+          <h4 class="font-semibold mt-2">Traçage</h4>
+          <p class="mt-1 text-slate-600">Implantation au cordeau de l’emplacement des bordures.</p>
+        </li>
+
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold text-slate-900">2</div>
+          <h4 class="font-semibold mt-2">Fondation</h4>
+          <p class="mt-1 text-slate-600">Réalisation du lit de pose (béton ou grave) adapté.</p>
+        </li>
+
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold text-slate-900">3</div>
+          <h4 class="font-semibold mt-2">Pose & réglage</h4>
+          <p class="mt-1 text-slate-600">Alignement, niveaux, rayons et joints si nécessaire.</p>
+        </li>
+
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold text-slate-900">4</div>
+          <h4 class="font-semibold mt-2">Finitions</h4>
+          <p class="mt-1 text-slate-600">Reprise des abords, talus, enrobés ou gravillons.</p>
+        </li>
+
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold text-slate-900">5</div>
+          <h4 class="font-semibold mt-2">Contrôle</h4>
+          <p class="mt-1 text-slate-600">Vérification des pentes, alignements et écoulements.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Avant / Après -->
+    <section id="avantapres" class="mt-14">
+      <div class="flex items-center gap-4 mb-3">
+        <h3 class="text-3xl font-bold">Prestations Executées</h3>
+      </div>
+
+      <div class="flex justify-start">
+        <div class="w-full max-w-xs rounded-2xl border border-slate-200 bg-white shadow-lg overflow-hidden">
+          <img
+            id="bordure-slider"
+            src="images/bordures/bordure-1.jpg"
+            alt="Réseaux HNMTP"
+            class="w-full h-auto block object-contain transition-opacity duration-700"
+          >
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const images = [
+        "images/bordures/bordure-1.jpg",
+        "images/bordures/bordure-2.jpg",
+        "images/bordures/bordure-3.jpg",
+        "images/bordures/bordure-4.jpg",
+        "images/bordures/bordure-5.jpg"
+      ];
+
+      const img = document.getElementById("bordure-slider");
+      let i = 0;
+      const delay = 5000; // 6 secondes
+
+      setInterval(() => {
+        img.classList.add("opacity-0");
+        setTimeout(() => {
+          i = (i + 1) % images.length;
+          img.src = images[i];
+          img.classList.remove("opacity-0");
+        }, 300);
+      }, delay);
+    </script>
+
+    <!-- Inclus / chiffres -->
+    <section id="inclus" class="mt-14">
+      <h3 class="text-3xl font-bold">Ce qui est inclus</h3>
+
+      <div class="grid gap-6 md:grid-cols-3 mt-4 text-sm">
+        <div class="border rounded-2xl p-5 shadow-sm">
+          <h4 class="font-semibold">Étude du projet</h4>
+          <p class="mt-1 text-slate-600">Analyse des niveaux, des écoulements et des contraintes esthétiques.</p>
+        </div>
+
+        <div class="border rounded-2xl p-5 shadow-sm">
+          <h4 class="font-semibold">Mise en œuvre complète</h4>
+          <p class="mt-1 text-slate-600">Terrassement, fondations, pose de bordures et caniveaux.</p>
+        </div>
+
+        <div class="border rounded-2xl p-5 shadow-sm">
+          <h4 class="font-semibold">Finitions propres</h4>
+          <p class="mt-1 text-slate-600">Reprise des abords pour un rendu net et durable.</p>
+        </div>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3 mt-6 text-center text-sm">
+        <div class="rounded-2xl border p-5 bg-yellow-50">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Chantiers bordures/an</div>
+          <div class="text-3xl font-extrabold mt-1">+ 40</div>
+        </div>
+        <div class="rounded-2xl border p-5 bg-yellow-50">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Satisfaction</div>
+          <div class="text-3xl font-extrabold mt-1">100 %</div>
+        </div>
+        <div class="rounded-2xl border p-5 bg-yellow-50">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Délais tenus</div>
+          <div class="text-3xl font-extrabold mt-1">95 %</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="mt-14">
+      <h3 class="text-3xl font-bold">FAQ</h3>
+
+      <div class="mt-4 space-y-3 text-sm">
+        <details class="border rounded-xl p-4 shadow-sm bg-white">
+          <summary class="font-semibold cursor-pointer">Faut-il déjà avoir l’enrobé pour poser des bordures ?</summary>
+          <p class="mt-2 text-slate-600">
+            Non, nous pouvons poser les bordures en amont puis préparer le support en vue d’un enrobé ou d’un autre revêtement.
+          </p>
+        </details>
+
+        <details class="border rounded-xl p-4 shadow-sm bg-white">
+          <summary class="font-semibold cursor-pointer">Les bordures servent-elles à retenir la terre ?</summary>
+          <p class="mt-2 text-slate-600">
+            Oui, elles peuvent servir de retenue de terre, de délimitation et de guidage pour les eaux de ruissellement.
+          </p>
+        </details>
+
+        <details class="border rounded-xl p-4 shadow-sm bg-white">
+          <summary class="font-semibold cursor-pointer">Peut-on faire de petites longueurs ?</summary>
+          <p class="mt-2 text-slate-600">
+            Oui, nous intervenons aussi pour de petites sections (devant de garage, entrée piétonne, etc.).</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="mt-14">
+      <div class="rounded-2xl bg-slate-900 text-white p-8 text-center">
+        <h3 class="text-2xl font-bold">Un projet de bordures ou d’aménagement ?</h3>
+        <p class="mt-2 text-white/80">Allées, accès, tours de maison, talus : décrivez-nous votre besoin.</p>
+        <a href="contact.html"
+           class="mt-5 inline-block bg-yellow-400 text-slate-900 px-6 py-3 rounded-xl font-semibold">
+          Demander un devis
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- COLONNE DROITE -->
+  <aside class="h-min sticky top-24 border rounded-2xl p-5 shadow-sm bg-white hidden lg:block">
+    <p class="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-2">Sommaire</p>
+
+    <nav class="space-y-2 text-sm">
+      <a href="#prestations" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Prestations</a>
+      <a href="#etapes" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Étapes</a>
+      <a href="#avantapres" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Prestations Executées</a>
+      <a href="#inclus" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Ce qui est inclus</a>
+      <a href="#faq" class="block px-3 py-2 rounded-lg hover:bg-slate-50">FAQ</a>
+    </nav>
+
+    <div class="mt-5 border-t pt-4 text-sm">
+      <p class="font-semibold mb-1">Contact rapide</p>
+      <p>Tél. : <a href="tel:+33774841337" class="underline">07 74 84 13 37</a></p>
+      <p class="mt-1 text-xs text-slate-500">Lun–Ven • 8h–18h</p>
+      <a href="contact.html"
+         class="mt-3 inline-block w-full text-center bg-slate-900 text-white text-sm px-4 py-2 rounded-xl font-semibold">
+        Formulaire de devis
+      </a>
+    </div>
+  </aside>
+
+</section>
+
+<!-- =======================
+       FOOTER
+======================== -->
+<footer class="text-center text-sm text-slate-600 py-8 border-t">
+  © HNMTP – SIREN 929 391 274 — APE 43.12A  
+</footer>
+
+<!-- =======================
+       WHATSAPP BUBBLE
+======================== -->
+<a href="https://wa.me/33774841337?text=Bonjour,%20j’ai%20un%20projet%20de%20bordures%20ou%20d’aménagement."
+   class="fixed bottom-5 right-5 h-14 w-14 rounded-full bg-green-500 shadow-lg text-white
+          flex items-center justify-center text-2xl">
+   ✆
+</a>
+
+<!-- =======================
+       JS AVANT / APRÈS
+======================== -->
+</body>
+</html>

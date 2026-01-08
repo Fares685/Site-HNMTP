@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>HNMTP – Réseaux secs & Fibre</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes slow-zoom {
+      from { transform: scale(1.05); }
+      to   { transform: scale(1.12); }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+<header class="border-b py-5 bg-white/80 backdrop-blur">
+  <div class="container mx-auto flex items-center justify-between px-6">
+    <h1 class="text-xl font-bold">HNMTP</h1>
+    <nav class="flex gap-6 text-sm font-medium">
+      <a href="index.html" class="hover:text-yellow-500">Accueil</a>
+      <a href="services.html" class="hover:text-yellow-500">Services</a>
+      <a href="contact.html" class="hover:text-yellow-500">Contact</a>
+      <a href="partenaires.html" class="hover:text-yellow-500">Partenaires</a>
+    </nav>
+  </div>
+</header>
+
+<!-- BANNIÈRE RÉSEAUX SECS / FIBRE -->
+<section class="relative overflow-hidden">
+  <!-- voile sombre -->
+  <div class="absolute inset-0 bg-gradient-to-br from-slate-900/80 to-slate-700/50"></div>
+
+  <!-- image de fond (mets ici ta plus belle photo réseaux) -->
+  <img
+    src="images/reseaux/baniere reseaux.png"
+    alt="Pose de réseaux secs et fibre optique"
+    class="h-[45vh] md:h-[55vh] w-full object-cover scale-105 animate-[slow-zoom_18s_ease-in-out_infinite_alternate]"
+  >
+
+  <!-- contenu bannière -->
+  <div class="absolute inset-0 flex items-center">
+    <div class="container mx-auto px-6">
+      <div class="max-w-3xl text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]">
+        <span class="inline-flex items-center gap-2 rounded-full bg-yellow-400 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-900">
+          Service
+        </span>
+
+        <h2 class="mt-3 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight">
+          Réseaux secs / Fibre
+        </h2>
+
+        <p class="mt-3 text-sm md:text-base text-white/90">
+          Fourreaux, chambres de tirage, tirage de câbles et fibre optique, réfection de tranchées
+          pour vos réseaux électriques, télécoms et data.
+        </p>
+
+        <div class="mt-4 flex flex-wrap gap-2 text-[11px] md:text-xs">
+          <span class="rounded-full bg-white/10 px-3 py-1 border border-white/20 backdrop-blur">
+            Fourreaux & gaines
+          </span>
+          <span class="rounded-full bg-white/10 px-3 py-1 border border-white/20 backdrop-blur">
+            Chambres & regards
+          </span>
+          <span class="rounded-full bg-white/10 px-3 py-1 border border-white/20 backdrop-blur">
+            Tirage fibre / télécom
+          </span>
+          <span class="rounded-full bg-white/10 px-3 py-1 border border-white/20 backdrop-blur">
+            Réfection des tranchées
+          </span>
+        </div>
+
+        <a href="contact.html"
+           class="mt-5 inline-block rounded-xl bg-yellow-400 px-5 py-3 text-sm md:text-base font-semibold text-slate-900">
+          Demander un devis
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container mx-auto px-6 py-14 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+  <div>
+    <section id="prestations">
+      <h3 class="text-3xl font-bold">Prestations incluses</h3>
+      <p class="mt-2 text-slate-600">Travaux de réseaux secs pour électricité, télécoms, fibre et éclairage.</p>
+      <div class="grid gap-6 md:grid-cols-2 mt-6">
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Ouverture de tranchées</h4>
+          <p class="mt-1 text-sm text-slate-600">Traçage, terrassement et mise à niveau des fonds de fouille.</p>
+        </div>
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Pose de fourreaux & gaines</h4>
+          <p class="mt-1 text-sm text-slate-600">Mise en place des gaines adaptées (élec, télécom, fibre…).</p>
+        </div>
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Chambres & regards</h4>
+          <p class="mt-1 text-sm text-slate-600">Pose de chambres de tirage, boîtes de dérivation, regards.</p>
+        </div>
+        <div class="border rounded-2xl p-5 shadow-sm hover:-translate-y-1 hover:shadow-lg transition">
+          <h4 class="font-semibold">Réfection de tranchées</h4>
+          <p class="mt-1 text-sm text-slate-600">Remblaiement, compactage et reprise des enrobés si nécessaire.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="etapes" class="mt-14">
+      <h3 class="text-3xl font-bold">Étapes d’un chantier réseaux secs</h3>
+      <ol class="grid gap-6 md:grid-cols-5 mt-4 text-sm">
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold">1</div>
+          <h4 class="font-semibold mt-2">Étude</h4>
+          <p class="mt-1 text-slate-600">Traçage des réseaux et contraintes existantes.</p>
+        </li>
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold">2</div>
+          <h4 class="font-semibold mt-2">Ouverture</h4>
+          <p class="mt-1 text-slate-600">Terrassement des tranchées à la profondeur prescrite.</p>
+        </li>
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold">3</div>
+          <h4 class="font-semibold mt-2">Pose</h4>
+          <p class="mt-1 text-slate-600">Fourreaux, chambres, lit de pose, grille avertisseur.</p>
+        </li>
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold">4</div>
+          <h4 class="font-semibold mt-2">Contrôles</h4>
+          <p class="mt-1 text-slate-600">Tirage test, passage d’aiguille si nécessaire.</p>
+        </li>
+        <li class="border rounded-2xl p-4 shadow-sm">
+          <div class="h-8 w-8 flex items-center justify-center rounded-full bg-yellow-400 font-bold">5</div>
+          <h4 class="font-semibold mt-2">Réfection</h4>
+          <p class="mt-1 text-slate-600">Remblaiement, compactage, enrobés ou gravillons.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Prestations exécutées -->
+    <section id="avantapres" class="mt-14">
+      <div class="flex items-center gap-4 mb-3">
+        <h3 class="text-3xl font-bold">Prestations Executées</h3>
+      </div>
+
+      <div class="flex justify-start">
+        <div class="w-full max-w-xs rounded-2xl border border-slate-200 bg-white shadow-lg overflow-hidden">
+          <img
+            id="reseaux-slider"
+            src="images/reseaux/reseaux-1.png"
+            alt="Réseaux HNMTP"
+            class="w-full h-auto block object-contain transition-opacity duration-700"
+          >
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const images = [
+        "images/reseaux/reseaux-1.png",
+        "images/reseaux/reseaux-2.png",
+        "images/reseaux/reseaux-3.png",
+        "images/reseaux/reseaux-4.png",
+        "images/reseaux/reseaux-5.jpg"
+      ];
+
+      const img = document.getElementById("reseaux-slider");
+      let i = 0;
+      const delay = 5000; // 6 secondes
+
+      setInterval(() => {
+        img.classList.add("opacity-0");
+        setTimeout(() => {
+          i = (i + 1) % images.length;
+          img.src = images[i];
+          img.classList.remove("opacity-0");
+        }, 300);
+      }, delay);
+    </script>
+
+    <section id="faq" class="mt-14">
+      <h3 class="text-3xl font-bold">FAQ</h3>
+      <div class="mt-4 space-y-3 text-sm">
+        <details class="border rounded-xl p-4 shadow-sm bg-white">
+          <summary class="font-semibold cursor-pointer">Intervenez-vous pour les particuliers ?</summary>
+          <p class="mt-2 text-slate-600">Oui, pour les arrivées électriques, télécoms, fibre, portails, éclairages…</p>
+        </details>
+        <details class="border rounded-xl p-4 shadow-sm bg-white">
+          <summary class="font-semibold cursor-pointer">Vous travaillez avec des opérateurs fibre ?</summary>
+          <p class="mt-2 text-slate-600">
+            Nous réalisons l’infrastructure (gaines, chambres, tranchées). Le tirage final peut être assuré par l’opérateur.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section class="mt-14">
+      <div class="rounded-2xl bg-slate-900 text-white p-8 text-center">
+        <h3 class="text-2xl font-bold">Un projet de réseaux secs ou fibre ?</h3>
+        <p class="mt-2 text-white/80">Contactez-nous pour une étude sur mesure.</p>
+        <a href="contact.html" class="mt-5 inline-block bg-yellow-400 text-slate-900 px-6 py-3 rounded-xl font-semibold">
+          Demander un devis
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <aside class="h-min sticky top-24 border rounded-2xl p-5 shadow-sm bg-white hidden lg:block">
+    <p class="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-2">Sommaire</p>
+    <nav class="space-y-2 text-sm">
+      <a href="#prestations" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Prestations</a>
+      <a href="#etapes" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Étapes</a>
+      <a href="#avantapres" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Prestations Executées</a>
+      <a href="#faq" class="block px-3 py-2 rounded-lg hover:bg-slate-50">FAQ</a>
+    </nav>
+    <div class="mt-5 border-t pt-4 text-sm">
+      <p class="font-semibold mb-1">Contact rapide</p>
+      <p>Tél. : <a href="tel:+33774841337" class="underline">07 74 84 13 37</a></p>
+      <p class="mt-1 text-xs text-slate-500">Lun–Ven • 8h–18h</p>
+      <a href="contact.html"
+         class="mt-3 inline-block w-full text-center bg-slate-900 text-white text-sm px-4 py-2 rounded-xl font-semibold">
+        Formulaire de devis
+      </a>
+    </div>
+  </aside>
+</section>
+
+<footer class="text-center text-sm text-slate-600 py-8 border-t">
+  © HNMTP – SIREN 929 391 274 — APE 43.12A
+</footer>
+
+<a href="https://wa.me/33774841337?text=Bonjour,%20j’ai%20un%20projet%20de%20réseaux%20secs%20ou%20fibre."
+   class="fixed bottom-5 right-5 h-14 w-14 rounded-full bg-green-500 shadow-lg text-white flex items-center justify-center text-2xl">
+  ✆
+</a>
+
+</body>
+</html>
